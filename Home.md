@@ -66,3 +66,5 @@ Adição de funcionalidades é bem-vinda poderá melhorar a nota da dupla.
 ## Bibliografia Primária
 
 [AHO, Alfred V. .. [et al.]. Compiladores: princípios, técnicas e ferramentas - 2ª edição. Pearson 648 ISBN 9788588639249]() - Disponível na Biblioteca
+
+# Perguntas e Respostas
