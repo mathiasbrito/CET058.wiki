@@ -58,8 +58,20 @@ Adição de funcionalidades é bem-vinda poderá melhorar a nota da dupla.
 
 ## Equipes 2019.1
 
-(Participantes) - (Link Repositório)
-
+1. Eduardo Reis Nobre (reisnobre) e Raí Sales Pereira (pqnotavel) - (github.com/pqnotavel/compiladores)
+2. Eduardo Dantas (edantasn) e Ítalo Ramos - (github.com/edantasn/proj-comp)
+3. Higor Belém (higorbelem) e Isaac Allef (isaac-allef)  - (github.com/isaac-allef/compiladores_CET058
+4. Camila Dias (cdbarbosa) e Ian Moreira (ianmoreira) - github.com/cdbarbosa/Projeto-CET058
+5. Jefson Matos (jefson19) e Thales Augusto (tarv7) - (github.com/jefson19/compiladores)
+6. Marcos Rogério (mrpsousa) e Felipe Cardoso () - (github.com/mrpsousa/compiladores2019)
+7. Thiago Bomfim da Silva () e Adonias Alcântra () - 
+8. Brandon Ribeiro (ribeirobrandon) e Bruna Oliveira (xXxMadnessxXx) - (github.com/ribeirobrandon/projetocomp)
+9. Valber Francisco (valberf) e Daniel Lucas (danlss) - (github.com/valberf/projeto_compiladores)
+10. Matheus Almeida (matalmeida) e Alexandre Pedrecal (pedrecal) - (github.com/CET058-AM)
+11. Gabriel Figueiredo (gfgoes) e Marcos Fortuna (MarcosFortuna) -
+12. Márcio André (androca) e *** - (github.com/androca/compiladores)
+13. 
+ 
 
 # Bibliografia e Referências
 
