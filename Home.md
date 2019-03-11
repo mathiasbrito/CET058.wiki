@@ -22,9 +22,47 @@ O link para os slides vocês podem encontrar abaixo. Note que quando atualizados
 
 # Detalhes do Projeto
 
+Regras Básicas
+
+- Projeto será feito em duplas
+- Cada dupla deverá criar um repositório no GitHub
+- Definir a Sintaxe de uma Linguagem que realize:
+  * atrubuição
+  * expressões aritiméticas básicas
+  * expressões relacionais e lógicas
+  * contenha uma estrutura de seleção (ex, if...else)
+  * cotenha uma estrutura de repetição (ex, for)
+- Implemente um analisador Léxico     ( Parte 1 )
+- Implemente um analisador Sintático  ( Parte 2 )
+- Implemente um analisador Semântico  ( Parte 2 )
+- Documentação no Wiki do repositório ( Parte 3 )
+- Avaliação Oral                      ( Parte 3 )
+
+O projeto será dividido em 3 fases, que serão avaliadas independemente, cada uma compondo 1/3 do trabalho. Parte da avaliação será feita com base no código dentro dos repositórios.
+
+O repositório deve conter em sua raiz, três diretórios e sua estrutura deve ser a seguinte.
+
+```
+ _ /parte_1
+|  |_ /src
+|  |_ /experimentos
+|_ /parte_2
+|_ ...
+|_ /parte_3
+|_ ...
+```
+
+A definição da linguagem é chave e poderá mudar com o tempo visto que complexidades podem ser adicionadas/removidas. Medir a complexidade em uma fase inicial é muito difícil e por isso a definição da linguagem poderá variar com o tempo, contanto que contemple as especificações.
+
+Adição de funcionalidades é bem-vinda poderá melhorar a nota da dupla.
+
+## Equipes 2019.1
+
+(Participantes) - (Link Repositório)
+
+
 # Bibliografia e Referências
 
 ## Bibliografia Primária
 
 [AHO, Alfred V. .. [et al.]. Compiladores: princípios, técnicas e ferramentas - 2ª edição. Pearson 648 ISBN 9788588639249]() - Disponível na Biblioteca
-
